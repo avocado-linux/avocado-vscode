@@ -77,3 +77,7 @@ jobs:
         run: npx vsce publish --no-dependencies
         env:
           VSCE_PAT: ${{ secrets.VSCE_PAT }}
+
+      - name: Publish to Open VSX Registry
+        if: secrets.OVSX_PAT != ''
+        run: npx ovsx publish *.vsix --pat ${{ secrets.OVSX_PAT }}
