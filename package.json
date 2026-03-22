@@ -168,6 +168,6 @@
     "typescript": "^5.3.2"
   },
   "dependencies": {
-    "yaml": "^2.3.4"
+    "yaml": "^2.8.3"
   }
 }
